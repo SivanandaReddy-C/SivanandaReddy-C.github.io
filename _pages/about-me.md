@@ -28,9 +28,9 @@ Understanding Intelligence. Engineering Intelligent Systems. Questioning Technol
 
 My academic journey has been shaped by a continuing interest in electronics, embedded computing, artificial intelligence and engineering education.
 
-With over 13 years of teaching experience, I have been involved in undergraduate engineering education, practical laboratory instruction, technical mentoring and academic activities.
+With over 13 years of teaching experience, I have been involved in undergraduate/postgraduate engineering education, practical laboratory instruction, technical mentoring and academic activities.
 
-My doctoral research at IIT Madras strengthened my interest in resource-efficient artificial intelligence and its implementation on embedded computing platforms.
+My doctoral research strengthened my interest in resource-efficient artificial intelligence and its implementation on embedded computing platforms.
 
 Over time, my interests have expanded from conventional electronic systems towards neural intelligence, Brain–Computer Interfaces, intelligent hardware architectures and interdisciplinary questions about cognition and technology.
 
@@ -139,10 +139,6 @@ I am particularly interested in creating learning resources that bridge the gap 
 
 I welcome academic collaborations, interdisciplinary discussions, research partnerships, technical exchanges and educational initiatives.
 
-Professional Profiles
-
-LinkedIn
-
-GitHub
+[LinkedIn](https://www.linkedin.com/in/csivananda-reddy)
 
 Exploring the Brain. Understanding Intelligence. Engineering Systems. Questioning Technology.
