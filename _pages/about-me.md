@@ -141,4 +141,3 @@ I welcome academic collaborations, interdisciplinary discussions, research partn
 
 [LinkedIn](https://www.linkedin.com/in/csivananda-reddy)
 
-Exploring the Brain. Understanding Intelligence. Engineering Systems. Questioning Technology.
