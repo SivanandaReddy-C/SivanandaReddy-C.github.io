@@ -2,7 +2,7 @@
 ---
 title: "Brain"
 author: "David Eagleman"
-cover: /images/book-covers/thinking-fast-and-slow.jpg
+cover: /images/book-covers/Profile.png
 rating: 5
 category: "Psychology and Cognitive Science"
 date_read: 2026-11-01
