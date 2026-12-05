@@ -1,0 +1,50 @@
+
+{% assign book_title = post.title %}
+
+<div class="book-entry">
+
+  {% if post.cover %}
+    <div class="book-cover">
+      <a href="{{ base_path }}{{ post.url }}">
+        <img src="{{ post.cover | relative_url }}"
+             alt="Cover of {{ book_title }}">
+      </a>
+    </div>
+  {% endif %}
+
+  <div class="book-details">
+
+    <h2 class="archive__item-title">
+      <a href="{{ base_path }}{{ post.url }}">
+        {{ book_title }}
+      </a>
+    </h2>
+
+    {% if post.author %}
+      <p class="book-author">{{ post.author }}</p>
+    {% endif %}
+
+    {% if post.rating %}
+      <p class="book-rating">
+        <strong>My Rating:</strong>
+        {% assign rating = post.rating | plus: 0 %}
+        {% for i in (1..5) %}
+          {% if i <= rating %}
+            <span class="star-filled">★</span>
+          {% else %}
+            <span class="star-empty">☆</span>
+          {% endif %}
+        {% endfor %}
+        <span>{{ rating }}/5</span>
+      </p>
+    {% endif %}
+
+    {% if post.category %}
+      <p class="book-category">{{ post.category }}</p>
+    {% endif %}
+
+    <a href="{{ base_path }}{{ post.url }}">Read my review →</a>
+
+  </div>
+
+</div>
