@@ -259,3 +259,53 @@
     }
 }
 
+
+/* Book layout for category archive pages */
+
+.book-entry {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin: 20px 0 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.book-cover {
+    flex: 0 0 130px;
+    width: 130px;
+}
+
+.book-cover img {
+    display: block;
+    width: 130px !important;
+    max-width: 130px !important;
+    height: auto !important;
+    object-fit: contain;
+}
+
+.book-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.book-details h2 {
+    margin-top: 0;
+}
+
+@media (max-width: 600px) {
+    .book-entry {
+        gap: 15px;
+    }
+
+    .book-cover {
+        flex: 0 0 95px;
+        width: 95px;
+    }
+
+    .book-cover img {
+        width: 95px !important;
+        max-width: 95px !important;
+    }
+}
+
