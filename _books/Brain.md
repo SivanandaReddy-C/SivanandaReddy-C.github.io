@@ -1,4 +1,3 @@
-
 ---
 title: "Brain"
 author: "David Eagleman"
