@@ -145,3 +145,117 @@
     margin-top: 2.2em;
     margin-bottom: 0.5em;
 }
+
+
+/* Books listing page */
+
+.books-list .book-entry {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin: 24px 0;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.books-list .book-cover {
+    flex: 0 0 130px;
+}
+
+.books-list .book-cover img {
+    display: block;
+    width: 130px;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain;
+    margin: 0;
+}
+
+.books-list .book-details {
+    flex: 1;
+}
+
+.books-list .book-details h2 {
+    margin-top: 0;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    .books-list .book-entry {
+        gap: 14px;
+    }
+
+    .books-list .book-cover {
+        flex-basis: 95px;
+    }
+
+    .books-list .book-cover img {
+        width: 95px;
+        max-height: 150px;
+    }
+}
+
+
+/* Individual book review page */
+
+.book-review__header {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    margin-bottom: 30px;
+}
+
+.book-review__cover {
+    flex: 0 0 150px;
+}
+
+.book-review__cover img {
+    display: block;
+    width: 150px;
+    max-height: 230px;
+    height: auto;
+    object-fit: contain;
+    margin: 0;
+}
+
+.book-review__info {
+    flex: 1;
+}
+
+.book-review__info h1 {
+    margin-top: 0;
+}
+
+.book-review__author {
+    font-size: 1.05em;
+    font-weight: 600;
+}
+
+.book-review__rating {
+    margin: 15px 0;
+}
+
+.star-filled {
+    color: #D69E24;
+}
+
+.star-empty {
+    color: #999;
+}
+
+@media (max-width: 600px) {
+    .book-review__header {
+        gap: 16px;
+    }
+
+    .book-review__cover {
+        flex-basis: 110px;
+    }
+
+    .book-review__cover img {
+        width: 110px;
+        max-height: 170px;
+    }
+}
+
