@@ -1,0 +1,56 @@
+
+---
+layout: single
+---
+
+<div class="book-review">
+
+  <div class="book-review__header">
+
+    {% if page.cover %}
+      <div class="book-review__cover">
+        <img src="{{ page.cover | relative_url }}"
+             alt="Cover of {{ page.title }}">
+      </div>
+    {% endif %}
+
+    <div class="book-review__info">
+
+      <h1>{{ page.title }}</h1>
+
+      {% if page.author %}
+        <p class="book-review__author">
+          By {{ page.author }}
+        </p>
+      {% endif %}
+
+      {% if page.rating %}
+        {% assign rating = page.rating | plus: 0 %}
+        <div class="book-review__rating">
+          <strong>My Rating:</strong>
+          {% for i in (1..5) %}
+            {% if i <= rating %}
+              <span class="star-filled">★</span>
+            {% else %}
+              <span class="star-empty">☆</span>
+            {% endif %}
+          {% endfor %}
+          <span>{{ rating }}/5</span>
+        </div>
+      {% endif %}
+
+      {% if page.category %}
+        <p class="book-review__category">
+          {{ page.category }}
+        </p>
+      {% endif %}
+
+    </div>
+
+  </div>
+
+  <div class="book-review__content">
+    {{ content }}
+  </div>
+
+</div>
