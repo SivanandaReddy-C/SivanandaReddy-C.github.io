@@ -28,7 +28,7 @@ Understanding Intelligence. Engineering Intelligent Systems. Questioning Technol
 
 My academic journey has been shaped by a continuing interest in electronics, embedded computing, artificial intelligence and engineering education.
 
-With over 13 years of teaching experience, I have been involved in undergraduate/postgraduate engineering education, practical laboratory instruction, technical mentoring and academic activities.
+With over 15 years of teaching experience, I have been involved in undergraduate/postgraduate engineering education, practical laboratory instruction, technical mentoring and academic activities.
 
 My doctoral research strengthened my interest in resource-efficient artificial intelligence and its implementation on embedded computing platforms.
 
