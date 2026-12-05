@@ -1,8 +1,8 @@
 ---
-title: "Brain"
+title: "The Brain"
 author: "David Eagleman"
 cover: /images/book-covers/brain.jpg
-rating: 5
+rating: 4
 category: "Psychology and Cognitive Science"
 date_read: 2026-11-01
 ---
