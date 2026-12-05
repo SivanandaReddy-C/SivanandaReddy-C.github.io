@@ -1,7 +1,7 @@
 ---
 title: "Brain"
 author: "David Eagleman"
-cover: /images/book-covers/Profile.png
+cover: /images/book-covers/brain.jpg
 rating: 5
 category: "Psychology and Cognitive Science"
 date_read: 2026-11-01
