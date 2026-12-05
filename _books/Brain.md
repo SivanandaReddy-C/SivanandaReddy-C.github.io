@@ -1,5 +1,5 @@
 ---
-title: "The Brain"
+title: "The Brain: The Story of You"
 author: "David Eagleman"
 cover: /images/book-covers/brain.jpg
 rating: 4
