@@ -296,7 +296,7 @@ defaults:
       path: ""
       type: books
     values:
-      layout: single
+      layout: book
       author_profile: true
       share: false
       comments: false
