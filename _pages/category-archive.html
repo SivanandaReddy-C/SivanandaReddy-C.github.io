@@ -1,17 +1,26 @@
 ---
 layout: archive
 permalink: /categories/
-title: "Posts by Category"
+title: "Books by Category"
 author_profile: true
 ---
 
 {% include base_path %}
-{% include group-by-array collection=site.posts field="categories" %}
 
-{% for category in group_names %}
-  {% assign posts = group_items[forloop.index0] %}
-  <h2 id="{{ category | slugify }}" class="archive__subtitle">{{ category }}</h2>
-  {% for post in posts %}
-    {% include archive-single.html %}
+{% assign book_categories = site.books | map: "category" | compact | uniq | sort %}
+
+{% for category in book_categories %}
+
+  <h2 id="{{ category | slugify }}" class="archive__subtitle">
+    {{ category }}
+  </h2>
+
+  {% for post in site.books %}
+
+    {% if post.category == category %}
+      {% include archive-single-book.html %}
+    {% endif %}
+
   {% endfor %}
+
 {% endfor %}
