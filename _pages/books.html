@@ -1,0 +1,19 @@
+
+---
+layout: archive
+title: "Books I've Read"
+permalink: /books/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p>A collection of books I have read, the ideas they explore, and my personal reflections on them.</p>
+
+<div class="books-list">
+  {% assign sorted_books = site.books | sort: "date_read" | reverse %}
+
+  {% for post in sorted_books %}
+    {% include archive-single-book.html %}
+  {% endfor %}
+</div>
