@@ -4,7 +4,7 @@ author: "Robert T. Kiyosaki"
 cover: /images/book-covers/RDPD.jpg
 rating: 4
 category: "Self-Help"
-date_read: 2027-11-01
+date_read: 2017-11-01
 ---
 
 ## My Review
