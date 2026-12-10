@@ -2,7 +2,7 @@
 title: "Rich Dad Poor Dad"
 author: "Robert T. Kiyosaki"
 cover: /images/book-covers/RDPD.jpg
-rating: 4
+rating: 3
 category: "Self-Help"
 date_read: 2017-11-01
 ---
