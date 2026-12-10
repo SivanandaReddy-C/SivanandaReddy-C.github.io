@@ -4,7 +4,7 @@ author: "Robin Sharma"
 cover: /images/book-covers/Themonkwhosold.jpg
 rating: 5
 category: "Wisdom"
-date_read: 2015-11-01
+date_read: 2013-11-01
 ---
 
 ## My Review
