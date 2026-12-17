@@ -4,7 +4,7 @@ author: "Ashwin Sanghi"
 cover: /images/book-covers/13STBGL.jpg
 rating: 5
 category: "Self-Help"
-date_read: 2024-11-01
+date_read: 2024-09-01
 ---
 
 ## My Review
