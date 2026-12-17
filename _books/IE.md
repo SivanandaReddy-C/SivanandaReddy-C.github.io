@@ -4,7 +4,7 @@ author: "Sadghuru"
 cover: /images/book-covers/IE.jpg
 rating: 5
 category: "Wisdom"
-date_read: 2017-09-01
+date_read: 2024-10-01
 ---
 
 ## My Review
