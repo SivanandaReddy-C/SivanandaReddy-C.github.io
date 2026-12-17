@@ -4,7 +4,7 @@ author: "Srirangam Srinivasarao (Sri Sri)"
 cover: /images/book-covers/MP.jpg
 rating: 5
 category: "Poetry"
-date_read: 2018-11-01
+date_read: 2013-12-01
 ---
 
 ## My Review
