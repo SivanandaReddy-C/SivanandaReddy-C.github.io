@@ -4,7 +4,7 @@ author: "Kevin Simler & Robin Hanson"
 cover: /images/book-covers/TEITB.jpg
 rating: 4
 category: "Psychology and Cognitive Science"
-date_read: 2026-10-19
+date_read: 2026-10-18
 ---
 
 ## My Review
