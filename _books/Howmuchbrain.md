@@ -1,5 +1,5 @@
 ---
-title: "How Much Brain D0 We Really Need?"
+title: "How Much Brain Do We Really Need?"
 author: "Alexis Willet & Jennifer Barnett"
 cover: /images/book-covers/HMBDWRN.png
 rating: 4
